@@ -92,15 +92,4 @@ It is aligned with processes used for:
 
 ---
 
-## Future Improvements
 
-- Database integration
-- Web dashboard
-- Real-time validation rules
-- Multi-study support
-
----
-
-## Author
-
-Clinical Data Reconciliation Project
