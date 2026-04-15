@@ -1,0 +1,11 @@
+{
+  "name": "oncology-reconciliation-tracker",
+  "version": "1.0.0",
+  "main": "src/reconcile.js",
+  "scripts": {
+    "start": "node src/reconcile.js"
+  },
+  "dependencies": {
+    "csv-parser": "^3.0.0"
+  }
+}
